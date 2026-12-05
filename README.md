@@ -86,7 +86,7 @@ while True:
 ```
 ## OUTPUT
 CLIENT:
-![SERVER](client.png)
+![CLIENT](client.png)
 SERVER:
 ![SERVER](server.png)
 
